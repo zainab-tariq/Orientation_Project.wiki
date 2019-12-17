@@ -6,7 +6,7 @@
 * Steam VR Plug-in installed 
 
 ### 20 November 2019: 
-* Created shader for laser in using Unity Shader graph
+* Created shader for [Laser](https://github.com/zainab-tariq/Orientation_Project/wiki/Shaders-in-ShaderGraph#laser-shader) in using Unity Shader graph
 
 **Problem** 
 
@@ -18,7 +18,7 @@
 * For VR LWRP is better!
 
 ### 26 November 2019: 
-* Created grid shader for the Room in Shader Graph 
+* Created [Grid](https://github.com/zainab-tariq/Orientation_Project/wiki/Shaders-in-ShaderGraph#grid-shader) shader for the Room in Shader Graph 
 * The UV translate in X and Y Axis by using time node 
 
 **Problem** 
