@@ -74,5 +74,9 @@
 * Possible solution: Steam player prefab Camera setup wrong? 
 
 ### 17 December 2019
-* Volumetric light still don't work right 
+* Aura Volumetric light was deleted because it didn't work with Steam VR player 
+* Created 2 types of laser one with [Volumetric light](https://github.com/zainab-tariq/Orientation_Project/wiki/Progress-Screenshots#volumetric-light) asset and the other one with Steam plugin example prefab
+* Updated room 3D asset
+
+**Problem** 
 * Project still couldn't be uploaded on Github 
