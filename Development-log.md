@@ -44,26 +44,32 @@
 * Auro Volumetric Light asset installed 
 
 **Problem** 
-* All Shaders were shown pink 
+* All Shaders were shown pink
+ 
 **Solution**  
 * changed all shaders to LWRP 
 * Volumetric Lights still didn't show 
 
 ### 13 December 2019
-* Tried uploading the project to git hub 
+* Tried uploading the project to git hub
+ 
 **Problem** 
 * Files too large hence the project couldn’t be uploaded
+
 **Solution** 
 * Tried using Git LFS (Large File Storage) which also didn’t work
 
 ### 14 December 2019
 * Tried using different Volumetric light asset which also didn't work
+
 **Problem** 
 * Volumetric lights don't work in LWRP 
-* Some Volumetric lights still weren't shown right 
+* Some Volumetric lights still weren't shown right
+ 
 **Solution** 
-* Load Volumetric Light scripts in the camera 
-** to do:**
+* Load Volumetric Light scripts in the camera
+
+**to do:**
 * Aura volumetric lights not shown right 
 * Possible solution: Steam player prefab Camera setup wrong? 
 
