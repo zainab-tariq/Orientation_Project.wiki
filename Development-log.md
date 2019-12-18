@@ -17,6 +17,12 @@
 * Shader Graph only works with either LWRP (Lightweight Render Pipeline) or HDRP (High Definition Render Pipeline) of Unity 
 * For VR LWRP is better!
 
+### Laser Shader 
+### Date 20.11.2019  
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/Laser_Shadergraph.png)
+### Laser Shader Shader Graph Nodes 
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/LaserShader%20nodes.png)
+
 ### 26 November 2019: 
 * Created [Grid](https://github.com/zainab-tariq/Orientation_Project/wiki/Shaders-in-ShaderGraph#grid-shader) shader for the Room in Shader Graph 
 * The UV translate in X and Y Axis by using time node 
@@ -26,6 +32,12 @@
 
 **Solution** 
 * Possible solution would be to change the speed by setting the time to 0 instead of 1 
+
+### Grid Shader
+### Date 26.11.2019  
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/Room%20with%20gridshader.png)
+### Grid Shader Shader Graph Nodes 
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/Gridshader%20nodes%20.png)
 
 ### 4 December 2019: 
 
@@ -80,3 +92,9 @@
 
 **Problem** 
 * Project still couldn't be uploaded on Github 
+
+
+### Volumetric Light
+### Date 17.12.2019  
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/VolumetricLight_V1.png)
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/Lasers_V1.png)
