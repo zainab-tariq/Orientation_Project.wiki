@@ -6,7 +6,7 @@
 * Steam VR Plug-in installed 
 
 ### 20 November 2019: 
-* Created shader for [Laser](https://github.com/zainab-tariq/Orientation_Project/wiki/Shaders-in-ShaderGraph#laser-shader) in using Unity Shader graph
+* Created shader for Laser in using Unity Shader graph
 
 **Problem** 
 
@@ -24,7 +24,7 @@
 ![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/LaserShader%20nodes.png)
 
 ### 26 November 2019: 
-* Created [Grid](https://github.com/zainab-tariq/Orientation_Project/wiki/Shaders-in-ShaderGraph#grid-shader) shader for the Room in Shader Graph 
+* Created Grid shader for the Room in Shader Graph 
 * The UV translate in X and Y Axis by using time node 
 
 **Problem** 
@@ -87,7 +87,7 @@
 
 ### 17 December 2019
 * Aura Volumetric light was deleted because it didn't work with Steam VR player 
-* Created 2 types of laser one with [Volumetric light](https://github.com/zainab-tariq/Orientation_Project/wiki/Progress-Screenshots#volumetric-light) asset and the other one with Steam plugin example prefab
+* Created 2 types of laser one with Volumetric light asset and the other one with Steam plugin example prefab
 * Updated room 3D asset
 
 **Problem** 
