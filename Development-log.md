@@ -98,3 +98,26 @@
 **Date: 17.12.2019**  
 ![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/VolumetricLight_V1.png)
 ![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/Lasers_V1.png)
+
+### 19 December 2019
+* Test the project in Vive Headset 
+* adapt the size according to scale in VR
+* Set Github Desktop 
+
+**Problem** 
+* Volumetric light can only be seen through one lens of the headset
+
+### 20 - 21 December 2019
+* used line renderer to create laser 
+* used asset [laser machine](https://assetstore.unity.com/packages/tools/particles-effects/laser-machine-138230)
+* set up the scene with the glowing light spheres
+* animation of the spheres 
+
+### 22 December 2019
+* applied textures to the room
+
+### 3 January 2020
+* completed one animation of the spheres
+
+**Problem still to solve**
+* volumetric light in VR
