@@ -113,6 +113,8 @@
 * Set up the scene with the glowing light spheres
 * Animation of the spheres 
 
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/20.12.2019.png)
+
 ### 22 December 2019
 * Applied textures to the room
 
