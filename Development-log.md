@@ -113,7 +113,7 @@
 * Set up the scene with the glowing light spheres
 * Animation of the spheres 
 
-*Date: 20.12.2019**  
+**Date: 20.12.2019**  
 ![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/20.12.2019.png)
 
 ### 22 December 2019
