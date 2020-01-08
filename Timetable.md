@@ -1,21 +1,21 @@
 __November__
 - finalize the concept
 - set up Unity project 
-* laser lights shader/material in Unity 
-* 3D modeling
+- laser lights shader/material in Unity 
+- 3D modeling
 
 __December__
-* testing in VR
-* setting up the room with different lights 
-* animation of lights (lasers and lightspheres)
+- testing in VR
+- setting up the room with different lights 
+- animation of lights (lasers and lightspheres)
 
 __January__
 
-* texturing of the environment, e.g the textures of the room
-* Design and implementation of interactions in Unity 
+- texturing of the environment, e.g the textures of the room
+- Design and implementation of interactions in Unity 
 - scripting (playing animations accordingly)
- -- manipulate the lights (play Animation) by using switches/moving some objects (spheres)
--> how to move in the space (teleportation/walking)
+ - manipulate the lights (play Animation) by using switches/moving some objects (spheres)
+ - how to move in the space (teleportation/walking)
 
 * sound design 
 -> mix sounds (samples) which fit to the animations of the sound. 
