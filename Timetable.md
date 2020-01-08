@@ -5,14 +5,18 @@ __November__
 * 3D modeling
 
 __December__
-* sound design
+* testing in VR
 * animation of lights
 
 __January__
-* texturing of the environment
-* implement interactions in Unity 
+* texturing of the environment, e.g the textures of the room. 
+* Design and implementation of interactions in Unity 
+** how to move in the space (teleportation/walking)
+
+* sound design -> mix sounds (samples) which fit to the animations of the sound. 
 
 __February__
+* adding more animations of the light. 
 * adding effects, e.g fog
 * ambient lighting
 * sphere animation
