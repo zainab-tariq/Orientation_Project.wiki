@@ -22,6 +22,7 @@ __January__
 
 __February__
 * adding sound to the animations
+* animations of colors 
 * adding sounds to single objects (light spheres)
 * adding more animations of the light. 
 
