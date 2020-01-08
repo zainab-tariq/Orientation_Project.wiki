@@ -13,7 +13,8 @@ __January__
 * Design and implementation of interactions in Unity 
 ** how to move in the space (teleportation/walking)
 
-* sound design -> mix sounds (samples) which fit to the animations of the sound. 
+* sound design 
+  *-> mix sounds (samples) which fit to the animations of the sound. 
 
 __February__
 * adding more animations of the light. 
