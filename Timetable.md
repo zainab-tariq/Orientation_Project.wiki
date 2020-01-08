@@ -1,6 +1,6 @@
 __November__
-* finalize the concept
-* set up Unity project 
+- finalize the concept
+- set up Unity project 
 * laser lights shader/material in Unity 
 * 3D modeling
 
@@ -13,8 +13,8 @@ __January__
 
 * texturing of the environment, e.g the textures of the room
 * Design and implementation of interactions in Unity 
-* scripting (playing animations accordingly)
--> manipulate the lights (play Animation) by using switches/moving some objects (spheres)
+- scripting (playing animations accordingly)
+ -- manipulate the lights (play Animation) by using switches/moving some objects (spheres)
 -> how to move in the space (teleportation/walking)
 
 * sound design 
