@@ -14,7 +14,7 @@ __January__
 - texturing of the environment, e.g the textures of the room
 - Design and implementation of interactions in Unity 
 - scripting (playing animations accordingly)
- - manipulate the lights (play Animation) by using switches/moving some objects (spheres)
+ * manipulate the lights (play Animation) by using switches/moving some objects (spheres)
  - how to move in the space (teleportation/walking)
 
 * sound design 
