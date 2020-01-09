@@ -124,3 +124,16 @@
 
 **Problem still to solve**
 * Volumetric light in VR
+
+### 5 January 2020
+* Completed two more animations
+
+**Date: 07.01.2019**
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/07.01.2020.png)
+
+### 9 January 2020
+* modelled and textured another room 
+
+**Date: 09.01.2019**
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/09.01.2020.png)
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/09.01.2020_01.png)
