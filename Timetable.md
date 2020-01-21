@@ -16,10 +16,13 @@
 ### January
 | Tasks | Status|
 |-------|-------|
-|texturing of the environment, e.g the textures of the room |     ✓          |                   
+|texturing of the environment, e.g the textures of the room |✓|         
+|how to move in the space (teleportation/walking) |✓|          
 |Design and implementation of interactions in Unity |              |                       
-|scripting (playing animations accordingly) | - manipulate the lights (play Animation) by using switches/moving some objects (spheres) <br></br->- how to move in the space (teleportation/walking) ✓ |
+|scripting (playing animations accordingly)||
+|manipulate the lights (play Animation) by using switches/moving some objects (spheres) ||
 |sound design|- mix sounds (samples) which fit to the animations of the sound|
+
 ---
 ### February
 | Tasks | Status|
@@ -30,7 +33,7 @@
 |add more animations of the light |  | 
 |adding effects, e.g fog |  | 
 |ambient lighting |  | 
-|sphere animation | animations of sphere so that they rotate around the player | 
+|animations of sphere so that they rotate around the player || 
 |testing |  | |
 ---
 ### March
