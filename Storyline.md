@@ -4,3 +4,5 @@ After a few moments of silence another sounds start to appear and with it certai
 
 ------
 ## task breakdown
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/taskBreakdown1.png)
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/taskBreakdown2.png)
