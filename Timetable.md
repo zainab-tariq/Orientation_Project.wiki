@@ -28,7 +28,7 @@
 ### February
 | Tasks | Status|
 |-------|-------|
-|February | add sound to the animations|               |                   
+| add sound to the animations|               |                   
 |animations of colors  |              |                       
 |add sounds to single objects (light spheres) | |
 |add more animations of the light |  | 
