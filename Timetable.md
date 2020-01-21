@@ -21,7 +21,8 @@
 |Design and implementation of interactions in Unity |              |                       
 |scripting (playing animations accordingly)||
 |manipulate the lights (play Animation) by using switches/moving some objects (spheres) ||
-|sound design|- mix sounds (samples) which fit to the animations of the sound|
+|sound design||
+|mix sounds (samples) which fit to the animations of the lights||
 
 ---
 ### February
