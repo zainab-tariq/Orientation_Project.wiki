@@ -19,5 +19,5 @@
 * Ambient light and music to make the experience immersive
 * Tutorial to show the interaction possibilities
 * At the start of the experience the user is in a hallway 
-* + Implementation of fog 
+* Implementation of fog 
 * Spatial audio 
