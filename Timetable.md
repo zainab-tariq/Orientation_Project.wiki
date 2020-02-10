@@ -29,7 +29,7 @@
 | Tasks | Status|
 |-------|-------|
 | add sound to the animations|               |                   
-|animations of colors  |              |                       
+|animations of colors  | ✓ |                       
 |add sounds to single objects (light spheres) | |
 |add more animations of the light |  | 
 |adding effects, e.g fog |  | 
