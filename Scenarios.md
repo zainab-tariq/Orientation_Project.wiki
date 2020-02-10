@@ -17,7 +17,7 @@
 * There is audio attached to single objects e.g spheres and upon interaction with these objects different sounds are played
 * ~~The scale of the installation can be changed~~
 * Ambient light and music to make the experience immersive
-* Tutorial to show the interaction possibilities
-* At the start of the experience the user is in a hallway 
-* Implementation of fog 
-* Spatial audio 
+* + Tutorial to show the interaction possibilities
+* + At the start of the experience the user is in a hallway 
+* + Implementation of fog 
+* + Spatial audio 
