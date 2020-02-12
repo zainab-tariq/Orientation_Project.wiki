@@ -1,4 +1,4 @@
-##updated Timeline
+## Updated Timeline
 ### November
 | Tasks | Status|
 |-------|-------|
