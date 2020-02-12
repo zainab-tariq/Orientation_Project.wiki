@@ -27,22 +27,21 @@
 ### February
 | Tasks | Status|
 |-------|-------|
-| add sound to the animations|               |                   
+|add sound to the animations| |                   
 |animations of colors  | ✓ |                       
-|add sounds to single objects (light spheres) | |
+|attach sound to objects + functionality | |
 |add more animations of the light |  | 
-|adding effects, e.g fog |  | 
-|ambient lighting |  | 
 |interaction with spheres (disappear when touched & play sound attached) |  | 
 |animations of sphere so that they rotate around the player |✓| 
+
 ---
 ### March
 | Tasks | Status|
 |-------|-------|
 |testing |  | |
 |another room with string like lights that can be moved resulting in playing different sounds|
-|attach sound to objects + functionality | |
 |ambient music |  |
+|ambient lighting |  | 
 |instructions at the beginning of the experience |  | |
 
 
