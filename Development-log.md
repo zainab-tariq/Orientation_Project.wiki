@@ -1,3 +1,11 @@
+### 12 February 2020
+* add more laser and Spheres
+* Script for spheres to orbit around the player 
+
+### 03 February 2020
+* add more animations for laser and spheres
+* add color animations 
+
 ### 17 January 2020
 * installed and tested Unity Steam audio asset for spatial sound
 
