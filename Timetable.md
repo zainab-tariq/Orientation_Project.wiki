@@ -1,4 +1,4 @@
-
+##updated Timeline
 ### November
 | Tasks | Status|
 |-------|-------|
@@ -18,9 +18,8 @@
 |-------|-------|
 |texturing of the environment, e.g the textures of the room |✓|         
 |how to move in the space (teleportation/walking) |✓|          
-|Design and implementation of interactions in Unity |              |                       
+|Design and implementation of interactions in Unity | |                       
 |scripting (playing animations accordingly)||
-|manipulate the lights (play Animation) by using switches/moving some objects (spheres) ||
 |sound design||
 |mix sounds (samples) which fit to the animations of the lights||
 
@@ -34,13 +33,13 @@
 |add more animations of the light |  | 
 |adding effects, e.g fog |  | 
 |ambient lighting |  | 
-|animations of sphere so that they rotate around the player || 
-|testing |  | |
+|interaction with spheres (disappear when touched & play sound attached) |  | 
+|animations of sphere so that they rotate around the player |✓| 
 ---
 ### March
 | Tasks | Status|
 |-------|-------|
-| extra interactions (according to the position of the user)|               |
+|testing |  | |
 |another room with string like lights that can be moved resulting in playing different sounds|
 |attach sound to objects + functionality | |
 |ambient music |  |
@@ -49,6 +48,7 @@
 
 
 ---
+## old timeline
 __November__
 * finalize the concept ✓
 * set up Unity project ✓
