@@ -1,6 +1,7 @@
 ### 12 February 2020
 * add more laser and Spheres
 * Script for spheres to orbit around the player 
+* Script for sphere interaction
 
 ### 03 February 2020
 * add more animations for laser and spheres
