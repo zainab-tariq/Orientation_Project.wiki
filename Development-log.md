@@ -1,3 +1,8 @@
+### 15 February 2020
+* tried changing color by script
+* Problem: If single material is used for multiple game objects the color changes for all of them
+* solution: create separate materials for all of the gameObjects (Sphere and Lasers)
+
 ### 12 February 2020
 * add more laser and Spheres
 * Script for spheres to orbit around the player 
