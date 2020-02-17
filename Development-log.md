@@ -1,3 +1,7 @@
+### 17 February 2020
+* solved problem with interaction script. instead of disabling the mesh renderer a coroutine is added and gameObject is disabled after the audio is played 
+* first animation is played when the player interacts with the sphere 
+
 ### 15 February 2020
 * tried changing color by script
 * Problem: If single material is used for multiple game objects the color changes for all of them
