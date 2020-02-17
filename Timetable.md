@@ -18,8 +18,8 @@
 |-------|-------|
 |texturing of the environment, e.g the textures of the room |✓|         
 |how to move in the space (teleportation/walking) |✓|          
-|Design and implementation of interactions in Unity | |                       
-|scripting (playing animations accordingly)||
+|Design and implementation of interactions in Unity |✓|                       
+|scripting (playing animations accordingly)|✓|
 |sound design||
 |mix sounds (samples) which fit to the animations of the lights||
 
