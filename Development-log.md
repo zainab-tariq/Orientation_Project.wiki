@@ -1,3 +1,8 @@
+### 19 - 21 February 2020
+* finished 1min of Animation with audio 
+* interaction script modified to play the right track 
+* lighting 
+
 ### 17 February 2020
 * solved problem with interaction script. instead of disabling the mesh renderer a coroutine is added and gameObject is disabled after the audio is played 
 * first animation is played when the player interacts with the sphere 
