@@ -20,14 +20,14 @@
 |how to move in the space (teleportation/walking) |✓|          
 |Design and implementation of interactions in Unity |✓|                       
 |scripting (playing animations accordingly)|✓|
-|sound design||
-|mix sounds (samples) which fit to the animations of the lights||
+|sound design|✓|
+|mix sounds (samples) which fit to the animations of the lights|✓|
 
 ---
 ### February
 | Tasks | Status|
 |-------|-------|
-|add sound to the animations| |                   
+|add sound to the animations|✓|                   
 |animations of colors  | ✓ |                       
 |attach sound to objects + functionality | |
 |add more animations of the light |  | 
@@ -39,6 +39,7 @@
 | Tasks | Status|
 |-------|-------|
 |testing |  | |
+|Hallway modeling/texturing |  | |
 |another room with string like lights that can be moved resulting in playing different sounds|
 |ambient music |  |
 |ambient lighting |  | 
