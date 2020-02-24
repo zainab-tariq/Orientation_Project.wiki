@@ -5,6 +5,7 @@
 * changed scale of lights at the side 
 * side lights change color after the first animation is done 
 * teleportation color changed (script)
+* first room (hallway) assembled
 * Problem: The lineRendere looked glitchy in VR
 * solution: Turned on anti aliasing to the highest value 
 
