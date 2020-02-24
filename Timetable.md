@@ -38,11 +38,11 @@
 ### March
 | Tasks | Status|
 |-------|-------|
-|testing |  | |
 |Hallway modeling/texturing | ✓ | |
 |another room with string like lights that can be moved resulting in playing different sounds|
 |ambient music |  |
 |ambient lighting |  | 
 |instructions at the beginning of the experience |  | |
+|testing |  | |
 
 
