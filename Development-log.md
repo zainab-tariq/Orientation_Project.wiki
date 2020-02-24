@@ -1,3 +1,11 @@
+### 23 February 2020
+* first animation with audio done 
+* tested in VR
+* changed scale 
+* teleportation color changed 
+* Problem: The lineRendere looked glitchy in VR
+* solution: Turned on anti aliasing to the highest value 
+
 ### 19 - 21 February 2020
 * finished 1min of Animation with audio 
 * interaction script modified to play the right track 
