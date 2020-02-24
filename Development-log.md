@@ -2,7 +2,9 @@
 * first animation with audio done 
 * tested in VR
 * changed scale 
-* teleportation color changed 
+* changed scale of lights at the side 
+* side lights change color after the first animation is done 
+* teleportation color changed (script)
 * Problem: The lineRendere looked glitchy in VR
 * solution: Turned on anti aliasing to the highest value 
 
