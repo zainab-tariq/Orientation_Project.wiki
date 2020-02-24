@@ -8,6 +8,7 @@
 * first room (hallway) assembled
 * Problem: The lineRendere looked glitchy in VR
 * solution: Turned on anti aliasing to the highest value 
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/progress%2024.02.2020.png)
 
 ### 19 - 21 February 2020
 * finished 1min of Animation with audio 
