@@ -3,6 +3,7 @@
 * assets from unity store and other sources were used and changed 
 * to do for the next day: 
    - update storyline
+   - update timeline
    - add colliders to everything
    - add background sound
    - interaction with the door, i.e load next scene upon touching door and pressing the trigger 
