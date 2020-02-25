@@ -2,10 +2,10 @@
 * finished modeling and texturing the hallway
 * assets from unity store and other sources were used and changed 
 * to do for the next day: 
- - update storyline
- - add colliders to everything
- - add background sound
- - interaction with the door, i.e load next scene upon touching door and pressing the trigger 
+   - update storyline
+   - add colliders to everything
+   - add background sound
+   - interaction with the door, i.e load next scene upon touching door and pressing the trigger 
 
 ![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/progress_25.02.2020.PNG)
 
