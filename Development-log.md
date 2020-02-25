@@ -1,3 +1,17 @@
+### 25 February 2020
+* finished modeling and texturing the hallway
+* assets from unity store and other sources were used and changed 
+
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/progress_25.02.2020.PNG)
+
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/hallway_spotlight.PNG)
+
+### 24 February 2020
+* PostProcessing antialiasing fixed
+* first room (hallway) assembled
+
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/hallway%2024.02.2020.png)
+
 ### 23 February 2020
 * first animation with audio done [link](https://drive.google.com/file/d/19e5lDh6st-4vtpOgM7Spw3ZoIkyEpdlW/view?usp=drive_web)
 * tested in VR
@@ -5,13 +19,10 @@
 * changed scale of lights at the side 
 * side lights change color after the first animation is done 
 * teleportation color changed (script)
-* first room (hallway) assembled
 * Problem: The lineRendere looked glitchy in VR
 * solution: Turned on anti aliasing to the highest value 
 
 ![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/progress%2024.02.2020.png)
-
-![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/hallway%2024.02.2020.png)
 
 ### 19 - 21 February 2020
 * finished 1min of Animation with audio 
