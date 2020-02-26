@@ -1,3 +1,9 @@
+### 26 February 2020
+* wrote script for interaction with door 
+* wrote script for changing from the first scene to the next
+* build fade in to the new scene 
+* colliders added to the first scene 
+
 ### 25 February 2020
 * finished modeling and texturing the hallway
 * assets from unity store and other sources were used and changed 
