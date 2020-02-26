@@ -7,6 +7,3 @@ The experience starts with the user being in a long hallway with lights on the w
 After a few moments of silence another sounds start to appear and with it certain box like illuminations appear in the room. These get illuminated one after another and pulse like sound can be heard. These illuminations appear to move from the front of the room to the back. The sound also appear to be moving from the front to the back, creating a spacial feeling. The user is then led toward the back of the room. where there is another entry and the user finds herself/himself in a smaller room with light objects like shinning ropes and sphere and upon touching them different sound come out of them and they disappear after you touch them. When all of these objects disappear the room gets dark and the experience ends. 
 
 ------
-## task breakdown
-![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/taskBreakdown1.png)
-![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/taskBreakdown2.png)
