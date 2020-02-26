@@ -62,6 +62,10 @@
 ### 17 January 2020
 * installed and tested Unity Steam audio asset for spatial sound
 
+**task breakdown**
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/taskBreakdown1.png)
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/taskBreakdown2.png)
+
 ### 13 January 2020
 * wrote rough storyline of the whole experience 
 
