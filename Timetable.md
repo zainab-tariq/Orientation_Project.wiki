@@ -30,7 +30,7 @@
 |add sound to the animations|✓|                   
 |animations of colors  | ✓ |                       
 |attach sound to objects + functionality | |
-|add more animations of the light |  | 
+|add second animations of the light |  | 
 |interaction with spheres (disappear when touched & play sound attached) | ✓ | 
 |animations of sphere so that they rotate around the player |✓| 
 
@@ -38,11 +38,11 @@
 ### March
 | Tasks | Status|
 |-------|-------|
+|sound for second animation| | 
 |Hallway modeling/texturing | ✓ | |
-|another room with string like lights that can be moved resulting in playing different sounds|
-|ambient music |  |
+|Visual improvements| | 
 |ambient lighting |  | 
 |instructions at the beginning of the experience |  | |
 |testing |  | |
-
+|bug fixing |  | |
 
