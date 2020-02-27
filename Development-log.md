@@ -7,6 +7,7 @@
 * build fade-in to the new scene 
 * colliders added to the first scene 
 * updated storyline
+* updated timeline
 
 ### 25 February 2020
 * finished modeling and texturing the hallway
