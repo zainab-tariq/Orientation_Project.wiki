@@ -1,6 +1,7 @@
 ### 27 February 2020
 * optimised script for interaction with spheres (option to choose if the interaction should happen on hover or on button press)
 * changed highlight color for intractable objects to white so that it's consistent 
+* updated script for the spheres to orbit around player (The distance from the player and the y position can be set manually for each sphere)
  
 ### 26 February 2020
 * wrote script for interaction with door 
