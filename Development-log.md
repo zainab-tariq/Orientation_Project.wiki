@@ -1,6 +1,6 @@
 ### 27 February 2020
 * optimised script for interaction with spheres (option to choose if the interaction should happen on hover or on button press)
-
+* to do: change highlight color for interactable objects? 
 ### 26 February 2020
 * wrote script for interaction with door 
 * wrote script for changing from the first scene to the next
