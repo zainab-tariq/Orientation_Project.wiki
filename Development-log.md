@@ -3,7 +3,7 @@
 * changed highlight color for intractable objects to white so that it's consistent 
 * updated script for the spheres to orbit around player (The distance from the player and the y position can be set manually for each sphere)
 
-* to do: translate the spheres near the player before orbiting 
+* **to do**: translate the spheres near the player before orbiting 
  
 ### 26 February 2020
 * wrote script for interaction with door 
@@ -16,7 +16,7 @@
 ### 25 February 2020
 * finished modeling and texturing the hallway
 * assets from unity store and other sources were used and changed 
-* to do for the next day: 
+* **to do** for the next day: 
    - update storyline
    - update timeline
    - add colliders to everything
