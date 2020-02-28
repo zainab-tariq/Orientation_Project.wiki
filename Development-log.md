@@ -1,3 +1,10 @@
+### 28 February 2020
+* Started doing the next animation 
+* tried changing the orbit script for sphere to translate toward the player before orbiting 
+* **problem:** Sphere translates away from the user 
+
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/progress-28.02.2020.PNG)
+
 ### 27 February 2020
 * optimised script for interaction with spheres (option to choose if the interaction should happen on hover or on button press)
 * changed highlight color for intractable objects to white so that it's consistent 
