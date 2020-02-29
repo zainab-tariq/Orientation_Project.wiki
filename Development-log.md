@@ -2,6 +2,7 @@
 * added smoke using particle system
 * wrote script for playing sound for the pulse 
 * finished first draft of the second animation
+
 ![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/smoke.PNG)
 
 ### 28 February 2020
