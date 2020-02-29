@@ -30,7 +30,7 @@
 |add sound to the animations|✓|                   
 |animations of colors  | ✓ |                       
 |attach sound to objects + functionality | |
-|add second animations of the light |  | 
+|add second animations of the light | ✓ | 
 |interaction with spheres (disappear when touched & play sound attached) | ✓ | 
 |animations of sphere so that they rotate around the player |✓| 
 
