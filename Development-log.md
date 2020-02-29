@@ -1,5 +1,6 @@
 ### 29 February 2020
 * added smoke using particle system
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/smoke.PNG)
 
 ### 28 February 2020
 * started doing the next animation 
