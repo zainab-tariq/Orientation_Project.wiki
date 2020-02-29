@@ -1,5 +1,8 @@
+### 29 February 2020
+* added smoke using particle system
+
 ### 28 February 2020
-* Started doing the next animation 
+* started doing the next animation 
 * tried changing the orbit script for sphere to translate toward the player before orbiting 
 * **problem:** Sphere translates away from the user 
 
