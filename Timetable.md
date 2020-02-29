@@ -38,6 +38,7 @@
 ### March
 | Tasks | Status|
 |-------|-------|
+|smoke| ✓ | 
 |sound for second animation| | 
 |Hallway modeling/texturing | ✓ | |
 |Visual improvements| | 
