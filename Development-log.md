@@ -1,3 +1,7 @@
+### 01 March 2020
+* updated script for orbiting the sphere around the player. The spheres translate towards the player and starts orbiting around 
+* added light animation for the hallway
+
 ### 29 February 2020
 * added smoke using particle system
 * wrote script for playing sound for the pulse 
