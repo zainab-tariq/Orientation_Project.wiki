@@ -2,11 +2,17 @@
 * Sphere orbit around the player 
 * Audio is specialized in the first scene
 * Sphere interaction (They disappear on touch)
-* **problem:** some sphere can't translate and keep vibrating at the same spot 
+* tested in VR
+* changed scale and sphere orbit properties
+* Bug fixes 
+* **problem:** 
+  * some sphere can't translate and keep vibrating at the same spot 
+  * Same player prefab has to be used for all scenes because of DoNotDestroyOnLoad
 * **to do:** 
   * add audio for second animation
   * add audio component for the floating spheres 
   * tutorial
+
 
 ### 01 March 2020
 * updated script for orbiting the sphere around the player. The spheres translate towards the player and starts orbiting around 
