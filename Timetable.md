@@ -41,7 +41,7 @@
 |smoke| ✓ | 
 |sound for second animation|✓| 
 |Hallway modeling/texturing | ✓ | |
-|Visual improvements| | 
+|visual improvements| | 
 |ambient lighting |  | 
 |instructions at the beginning of the experience |  | |
 |testing |  | |
