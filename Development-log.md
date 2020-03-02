@@ -5,14 +5,18 @@
 * tested in VR
 * changed scale and sphere orbit properties
 * Bug fixes 
+* added audio for second animation
+
 * **problem:** 
   * some sphere can't translate and keep vibrating at the same spot 
   * Same player prefab has to be used for all scenes because of DoNotDestroyOnLoad
+
 * **to do:** 
-  * add audio for second animation
   * add audio component for the floating spheres 
   * tutorial
+  * script for ending of the experience 
   * room should be darker
+  * wait a few second before starting the second animation
 
 ### 01 March 2020
 * updated script for orbiting the sphere around the player. The spheres translate towards the player and starts orbiting around 
