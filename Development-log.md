@@ -1,6 +1,13 @@
+### 02 March 2020
+* Sphere orbit around the player 
+* Audio is specialized in the first scene
+* **problem:** some sphere can't translate and keep vibrating at the same spot 
+
 ### 01 March 2020
 * updated script for orbiting the sphere around the player. The spheres translate towards the player and starts orbiting around 
 * added light animation for the hallway
+* updated second animation 
+* started working on the second audio sample 
 
 ### 29 February 2020
 * added smoke using particle system
