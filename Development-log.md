@@ -2,6 +2,10 @@
 * Sphere orbit around the player 
 * Audio is specialized in the first scene
 * **problem:** some sphere can't translate and keep vibrating at the same spot 
+* **to do:** 
+  * add audio for second animation
+  * add audio component for the floating spheres 
+  * tutorial
 
 ### 01 March 2020
 * updated script for orbiting the sphere around the player. The spheres translate towards the player and starts orbiting around 
