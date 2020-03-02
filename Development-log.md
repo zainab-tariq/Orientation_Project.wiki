@@ -1,10 +1,10 @@
 ### 02 March 2020
-* Sphere orbit around the player 
-* Audio is specialized in the first scene
-* Sphere interaction (They disappear on touch)
+* sphere orbit around the player 
+* audio is specialized in the first scene
+* sphere interaction (They disappear on touch)
 * tested in VR
 * changed scale and sphere orbit properties
-* Bug fixes 
+* bug fixes 
 * added audio for second animation
 
 * **problem:** 
