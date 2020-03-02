@@ -1,6 +1,7 @@
 ### 02 March 2020
 * Sphere orbit around the player 
 * Audio is specialized in the first scene
+* Sphere interaction (They disappear on touch)
 * **problem:** some sphere can't translate and keep vibrating at the same spot 
 * **to do:** 
   * add audio for second animation
