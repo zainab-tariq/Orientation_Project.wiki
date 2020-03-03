@@ -12,6 +12,12 @@
   * for incrementing the value of a variable if interaction was done a new public variable with a getter and setter on another script worked and event delegate was used in the setter to execute code whenever variable value changes 
   * for quitting the application (UnityEditor.isPlaying = false) worked
   * for the screen to fade to black to work VR_fade script had to be used for NoSteamVRFallbackObjects
+* **to do:** 
+  * add audio component for the floating spheres 
+  * tutorial
+  * room should be darker
+  * wait a few second before starting the second animation
+  * Application.Quit has to be used for the build
 
 ### 02 March 2020
 * sphere orbit around the player 
