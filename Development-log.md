@@ -1,3 +1,18 @@
+### 03 March 2020
+* implemented logic how the game should end 
+* improved ontouchInteraction script so that the user can only interact with the spheres once
+* **problem:** 
+  * how to get the number of interactions
+  * couldn't use update method to compare the interaction with the intractable number to see if all sphere have been touched because it calls the function every frame 
+  * first try was to increment a variable value whenever an interaction has been true but intractable script is loaded for each script 
+  * tried using event delegate which didn't work 
+  * Application.Quit doesn't work for unity editor.
+  * fade to black didn't work
+* **solution**
+  * for incrementing the value of a variable if interaction was done a new public variable with a getter and setter on another script worked and event delegate was used in the setter to execute code whenever variable value changes 
+  * for quitting the application (UnityEditor.isPlaying = false) worked
+  * for the screen to fade to black to work VR_fade script had to be used for NoSteamVRFallbackObjects
+
 ### 02 March 2020
 * sphere orbit around the player 
 * audio is specialized in the first scene
