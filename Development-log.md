@@ -1,6 +1,6 @@
 ### 04 March 2020
 * Added tutorial 
-* improved interaction script (bug fix)
+* improved interaction script so that animation starts a few second after the interaction + bug fix
 
 ![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/Tutorial.PNG)
 
