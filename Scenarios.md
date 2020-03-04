@@ -15,7 +15,7 @@
 * [x] The user can interact with the spheres moving around the user
 * [ ] There is audio attached to single objects e.g spheres and upon interaction with these objects different sounds are played
 * [x] Ambient light and music to make the experience immersive
-* [ ] Tutorial to show the interaction possibilities 
+* [x] Tutorial to show the interaction possibilities 
 * [x] At the start of the experience the user is in a hallway 
 * [x] Implementation of fog 
 * [x] Spatial audio 
