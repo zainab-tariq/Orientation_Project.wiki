@@ -1,6 +1,10 @@
 ### 04 March 2020
 * Added tutorial 
 * improved interaction script so that animation starts a few second after the interaction + bug fix
+* **to do:** 
+  * exit game when grip button is pressed
+  * Application.Quit has to be used for the build
+  * audio
 
 ![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/Tutorial.PNG)
 
