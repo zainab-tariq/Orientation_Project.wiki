@@ -4,6 +4,8 @@
 * **to do:** 
   * exit game when grip button is pressed
   * Application.Quit has to be used for the build
+  * fade into scene could be nice 
+  * audio at the start of the second scene
   * audio
 
 ![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/Tutorial.PNG)
