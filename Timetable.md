@@ -42,8 +42,8 @@
 |sound for second animation|✓| 
 |Hallway modeling/texturing | ✓ | |
 |visual improvements| | 
-|ambient lighting |  | 
-|instructions at the beginning of the experience |  | |
+|ambient lighting |✓| 
+|instructions at the beginning of the experience | ✓ | |
 |testing |  | |
 |bug fixing |  | |
 
