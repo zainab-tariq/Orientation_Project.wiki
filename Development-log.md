@@ -1,3 +1,8 @@
+### 04 March 2020
+* Added tutorial 
+
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/Tutorial.PNG)
+
 ### 03 March 2020
 * implemented logic how the game should end 
 * improved ontouchInteraction script so that the user can only interact with the spheres once
@@ -36,6 +41,8 @@
   * script for ending of the experience 
   * room should be darker
   * wait a few second before starting the second animation
+
+![](https://github.com/zainab-tariq/Orientation_Project/blob/master/img/secondAnimStart.PNG)
 
 ### 01 March 2020
 * updated script for orbiting the sphere around the player. The spheres translate towards the player and starts orbiting around 
