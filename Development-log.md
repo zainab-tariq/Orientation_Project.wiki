@@ -5,7 +5,7 @@
 * wrote script for fading out background audio when the first animation starts
 
 * **to do:**
-  *audio for spheres
+  * audio for spheres
   * end game at any moment 
   * make room darker 
  
