@@ -1,3 +1,8 @@
+### 05 March 2020
+* fixed audio for the second animation
+* wrote script for playing the beginning audio for the second room 
+* wrote script for fading out background audio when the first animation starts
+
 ### 04 March 2020
 * Added tutorial 
 * improved interaction script so that animation starts a few second after the interaction + bug fix
