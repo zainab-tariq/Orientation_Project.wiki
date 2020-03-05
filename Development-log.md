@@ -1,4 +1,5 @@
 ### 05 March 2020
+* finished audio for the second animation
 * fixed audio for the second animation
 * wrote script for playing the beginning audio for the second room 
 * wrote script for fading out background audio when the first animation starts
