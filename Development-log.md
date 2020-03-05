@@ -4,6 +4,11 @@
 * wrote script for playing the beginning audio for the second room 
 * wrote script for fading out background audio when the first animation starts
 
+* **to do:**
+  *audio for spheres
+  * end game at any moment 
+  * make room darker 
+ 
 ### 04 March 2020
 * Added tutorial 
 * improved interaction script so that animation starts a few second after the interaction + bug fix
