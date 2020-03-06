@@ -2,7 +2,7 @@
 * wrote script for ending game when grip button is pressed 
 * interaction tutorial at the beginning of the experience 
 * audio for Sphere interaction + functionality 
-* script for changing player position once the last audio sequence plays
+* added text for the end of experience
 
 * **to do:**
   * test in Vive headset 
