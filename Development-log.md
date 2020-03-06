@@ -13,6 +13,7 @@
   * change player position for end game 
   * Application.Quit has to be used for the build
   * test script for grip button input 
+  * disable player in the second scene
 
 ### 05 March 2020
 * finished audio for the second animation
