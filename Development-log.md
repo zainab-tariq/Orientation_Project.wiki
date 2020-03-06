@@ -1,3 +1,6 @@
+### 06 March 2020
+* wrote script for ending game when grip button is pressed 
+
 ### 05 March 2020
 * finished audio for the second animation
 * fixed audio for the second animation
