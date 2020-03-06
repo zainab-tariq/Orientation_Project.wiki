@@ -1,5 +1,18 @@
 ### 06 March 2020
 * wrote script for ending game when grip button is pressed 
+* interaction tutorial at the beginning of the experience 
+* audio for Sphere interaction + functionality 
+* script for changing player position once the last audio sequence plays
+
+* **to do:**
+  * test in Vive headset 
+  * test the build 
+
+* **things to change for the build:**
+  * change player position for fallback objects 
+  * change player position for end game 
+  * Application.Quit has to be used for the build
+  * test script for grip button input 
 
 ### 05 March 2020
 * finished audio for the second animation
