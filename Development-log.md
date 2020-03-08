@@ -4,7 +4,7 @@
 * cleaned Unity project (removed unused assets and GameObjects from the scenes)
 * tested in VR
 * made room room darker (post processing)
-* Built final version
+* Built final version 🎉
 
 ### 06 March 2020
 * wrote script for ending game when grip button is pressed 
