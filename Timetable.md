@@ -44,6 +44,6 @@
 |visual improvements| ✓ | 
 |ambient lighting |✓| 
 |instructions at the beginning of the experience | ✓ | |
-|testing |  | |
-|bug fixing |  | |
+|testing | ✓ | |
+|bug fixing | ✓ | |
 
