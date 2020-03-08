@@ -14,7 +14,7 @@
 
 * **things to change for the build:**
   * change player position for fallback objects 
-  * Application.Quit has to be used for the build
+  * Application.Quit has to be used for the build in GameEnd script and GripInput script
   * test script for grip button input 
   * disable player in the second scene
 
