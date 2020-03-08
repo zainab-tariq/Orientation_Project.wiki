@@ -1,3 +1,6 @@
+### 08 March 2020
+* updated script for orbit player so that the position of the player from first scene is used 
+
 ### 06 March 2020
 * wrote script for ending game when grip button is pressed 
 * interaction tutorial at the beginning of the experience 
