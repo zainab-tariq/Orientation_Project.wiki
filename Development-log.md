@@ -69,7 +69,7 @@
 * added audio for second animation
 * **problem:** 
   * some sphere can't translate and keep vibrating at the same spot 
-  * Same player prefab has to be used for all scenes because of DoNotDestroyOnLoad
+  * Same player prefab has to be used for all scenes because of DoNotDestroy in Steam VR_Behaviour script under player> SteamVRObjects > [SteamVR]
 * **to do:** 
   * add audio component for the floating spheres 
   * tutorial
