@@ -18,8 +18,7 @@
   * test script for grip button input 
   * disable player in the second scene
 
-<img src= "https://github.com/zainab-tariq/Orientation_Project/blob/master/img/spheretut.PNG" width="400" height="400">
-<img src= "https://github.com/zainab-tariq/Orientation_Project/blob/master/img/spherertut1.PNG" width="400" height="400">
+<img src= "https://github.com/zainab-tariq/Orientation_Project/blob/master/img/spheretut.PNG" width="400" height="400"<img src= "https://github.com/zainab-tariq/Orientation_Project/blob/master/img/spherertut1.PNG" width="400" height="400">
 
 ### 05 March 2020
 * finished audio for the second animation
