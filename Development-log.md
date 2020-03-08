@@ -13,7 +13,6 @@
 
 * **things to change for the build:**
   * change player position for fallback objects 
-  * change player position for end game 
   * Application.Quit has to be used for the build
   * test script for grip button input 
   * disable player in the second scene
