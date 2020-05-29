@@ -1,5 +1,5 @@
 ### 08 March 2020
-* video of walkthrough of the project -- **[link](https://drive.google.com/file/d/1G5YpDDT6UFFHzv0pkmZcaP1kpZ9v_Fgy/view)** -- (Unity Editor version)
+* video of walkthrough of the project -- **[link](https://drive.google.com/open?id=13QmjNQyRK9yRUjlEheiyAPsKQl-YycFW)** -- (Unity Editor version)
 * updated script for orbit player so that the position of the player from first scene is used 
 * cleaned Unity project (removed unused assets and GameObjects from the scenes)
 * tested in VR
